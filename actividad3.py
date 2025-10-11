@@ -65,7 +65,7 @@ def main(page: ft.Page):
         def select_submenu_item(text):
             def handler(e):
                 expanded_items["active_submenu"] = text
-               # print(f"Clicked: {text}")
+                
                 page.update()
             return handler
         
@@ -422,10 +422,9 @@ def main(page: ft.Page):
             border_radius=20,
             blur=ft.Blur(10, 10, ft.BlurTileMode.MIRROR)
         )
-    
-    # Main content area
+
     def create_main_content():
-        # Header with time chips
+
         header = ft.Row(
             controls=[
                 ft.Container(
@@ -463,7 +462,7 @@ def main(page: ft.Page):
             alignment=ft.MainAxisAlignment.END
         )
         
-        # Main room image
+        
         main_image = ft.Container(
             content=ft.Image(
                 src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
@@ -481,7 +480,7 @@ def main(page: ft.Page):
             )
         )
         
-        # Control cards row
+        
         cards_row = ft.Row(
             controls=[
                 create_room_card(
@@ -510,7 +509,7 @@ def main(page: ft.Page):
             expand=True
         )
     
-    # 3. Main layout (usa el nuevo sidebar_container)
+    
     main_layout = ft.Row(
         controls=[
             sidebar_container,
@@ -525,7 +524,7 @@ def main(page: ft.Page):
         expand=True
     )
     
-    # Add background image
+    
     page.add(
         ft.Stack(
             controls=[
