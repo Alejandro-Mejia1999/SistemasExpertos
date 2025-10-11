@@ -93,14 +93,14 @@ def main(page: ft.Page):
                                     ft.Container(
                                         padding=ft.padding.only(left=40),
                                         content=ft.ExpansionTile(
-                                            title=ft.Text("📁 Pisólicos", color="#c0caf5"),
+                                            title=ft.Text("📁 Prácticos", color="#c0caf5"),
                                             bgcolor="#2f3451",
                                             collapsed_bgcolor="#2f3451",
                                             controls=[
                                                 ft.Container(
                                                     padding=ft.padding.only(left=60),
                                                     content=ft.ListTile(
-                                                        title=ft.Text("📁 Economados", color="#c0caf5"),
+                                                        title=ft.Text("📁 Comprimidos", color="#c0caf5"),
                                                         bgcolor="#343a5d"
                                                     ),
                                                 ),
